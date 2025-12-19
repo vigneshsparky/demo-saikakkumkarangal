@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Kakkum Karangal | Old Age Home - Pudupattinam, Thanjavur</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Swiper JS for Reviews Carousel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <style>
+        :root {
+            --primary: #D32F2F;
+            --primary-light: #FF5252;
+            --secondary: #388E3C;
+            --accent: #FF9800;
+            --light: #FFFFFF;
+            --light-gray: #F5F5F5;
+            --medium-gray: #E0E0E0;
+            --dark: #212121;
+            --text: #424242;
+            --success: #4CAF50;
+            --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --radius: 8px;
+            --header-height: 70px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- 1. STICKY & RESPONSIVE HEADER --- */
+        .top-bar {
+            background-color: var(--dark);
+            color: white;
+            padding: 8px 0;
+            font-size: 0.85rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .legal-info {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .social-mini {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .legal-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .legal-info i {
+            color: var(--accent);
+        }
+
+        /* Header */
+        header {
+            background-color: white;
+            position: sticky;
+            top: 0;
+            /* left: 0; */
+            width: 100%;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            opacity: 0.9;
+        }
+
+        .logo-img {
+            height: 60px;
+            width: 60px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .logo-text h1 {
+            font-size: 1.4rem;
+            margin-bottom: 0;
+            color: var(--primary);
+        }
+
+        .logo-text p {
+            font-size: 0.75rem;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        /* Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 5px;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 8px 15px;
+            border-radius: 20px;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        nav a:hover {
+            background-color: rgba(211, 47, 47, 0.1);
+            color: var(--primary);
+        }
+
+        nav a.active {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        /* Donate Button in Header */
+        .header-donate-btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-donate-btn:hover {
+            background-color: var(--primary-light);
+            transform: scale(1.05);
+        }
+
+        /* Mobile Menu Button */
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--dark);
+            cursor: pointer;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+            z-index: 110;
+            background-color: var(--light-gray);
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: 100;
+            opacity: 0.8;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.9);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 200;
+            max-width: 800px;
+            padding: 40px;
+            background-color: white;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--medium-gray);
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text);
+            margin-bottom: 2.5rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--primary);
+            color: white;
+            padding: 14px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-light);
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background-color: #4CAF50;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .about-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: var(--radius);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .about-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .about-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+            color: white;
+        }
+
+        /* Activities & Achievements */
+        .activities-grid,
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .activity-card,
+        .achievement-card {
+            background-color: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .activity-card:hover,
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .card-img {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .activity-card:hover .card-img img,
+        .achievement-card:hover .card-img img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-date {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Gallery Section */
+        .gallery-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-button {
+            padding: 10px 25px;
+            background-color: var(--light-gray);
+            border: none;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-button.active-tab {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .tab-button:hover:not(.active-tab) {
+            background-color: var(--medium-gray);
+        }
+
+        .gallery-container {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .gallery-container.active-tab-content {
+            display: block;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 250px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+
+        .gallery-item img,
+        .gallery-item iframe {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Gallery Video Items */
+        .gallery-video-item {
+            position: relative;
+            cursor: pointer;
+            height: 250px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            background-color: var(--dark);
+        }
+
+        .gallery-video-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+
+        .gallery-video-item:hover img {
+            opacity: 0.9;
+            transform: scale(1.05);
+        }
+
+        .video-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70px;
+            height: 70px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            transition: var(--transition);
+            border: 3px solid white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-video-item:hover .video-play-btn {
+            background-color: var(--primary-light);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .video-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            font-weight: 600;
+        }
+
+        /* Video Modal */
+        #videoPlayerContainer iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: var(--radius);
+        }
+
+        /* Donation Section */
+        .donation-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 40px;
+            background-color: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .donation-table thead {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .donation-table th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .donation-table td {
+            padding: 15px;
+            border-bottom: 1px solid var(--medium-gray);
+        }
+
+        .donation-table tr:hover {
+            background-color: rgba(211, 47, 47, 0.05);
+        }
+
+        .donation-amount {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        /* Reviews Section */
+        .reviews-carousel {
+            margin-top: 40px;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .review-card {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            border: 1px solid var(--medium-gray);
+            transition: var(--transition);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .review-rating {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .reviewer-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--primary);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: var(--radius);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Fixed Contact Buttons */
+        .fixed-contact {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .whatsapp-btn,
+        .location-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+        }
+
+        .location-btn {
+            background-color: var(--primary);
+        }
+
+        .whatsapp-btn:hover,
+        .location-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Donation Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background-color: white;
+            max-width: 500px;
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .modal-header {
+            padding: 20px;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .close-modal:hover {
+            opacity: 0.8;
+        }
+
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 5px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(211, 47, 47, 0.1);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .success-message i {
+            font-size: 4rem;
+            color: var(--success);
+            margin-bottom: 20px;
+        }
+
+        /* Loading Spinner */
+        #pageLoadingSpinner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.3s ease;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--light-gray);
+            border-top: 4px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: white;
+            padding: 20px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--success);
+            z-index: 9999;
+            transform: translateX(120%);
+            transition: transform 0.3s ease;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .donate2 {
+            display: none !important;
+        }
+
+
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            nav ul {
+                gap: 5px;
+            }
+
+            nav a {
+                padding: 8px 12px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: flex;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 280px;
+                height: calc(100vh - 70px);
+                background-color: white;
+                flex-direction: column;
+                padding: 30px;
+                box-shadow: var(--shadow);
+                transition: var(--transition);
+                z-index: 999;
+            }
+
+            nav ul.active {
+                left: 0;
+            }
+
+            nav li {
+                width: 100%;
+            }
+
+            nav a {
+                padding: 15px;
+                border-radius: 5px;
+            }
+
+            .hero {
+                margin-top: 70px;
+            }
+
+            .hero-content {
+                padding: 30px 20px;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .donation-table {
+                display: block;
+                overflow-x: auto;
+            }
+
+            .fixed-contact {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .whatsapp-btn,
+            .location-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .donate1 {
+                display: none !important;
+            }
+
+            .donate2-div {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .donate2 {
+                display: block !important;
+            }
+
+            .logo-img {
+                display: none !important;
+            }
+
+            .logo-text {
+                font-size: 1rem !important;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+
+            .hero-content {
+                margin: 0 10px;
+                padding: 25px 20px;
+            }
+
+            .btn {
+                padding: 12px 25px;
+                font-size: 0.9rem;
+            }
+
+            .about-grid,
+            .activities-grid,
+            .achievements-grid,
+            .gallery-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .tab-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loading Spinner -->
+    <div id="pageLoadingSpinner">
+        <div class="spinner"></div>
+        <div class="loading-text">Sai Kakkum Karangal</div>
+    </div>
+
+    <!-- Top Bar with Legal Info -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="legal-info">
+                <span><i class="fas fa-file-contract"></i> TN/2023/456789</span>
+                <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+                <span><i class="fas fa-map-marker-alt"></i> Pudupattinam, Thanjavur</span>
+            </div>
+            <div class="social-mini">
+                <span><i class="fas fa-clock"></i> 24/7 Care Available</span>
+                <span><i class="fas fa-clock"></i> Best Old Age Home</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Sai Kakkum Karangal</h1>
+                    <p>Old Age Home - Pudupattinam</p>
+                </div>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#activities">Activities</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="header-donate-btn donate1" onclick="openDonationForm('General Donation', 1000)">
+                <i class="fas fa-hand-holding-heart"></i> Donate
+            </button>
+        </div>
+        <div class="donate2-div">
+            <button class="header-donate-btn donate2" onclick="openDonationForm('General Donation', 1000)">
+                <i class="fas fa-hand-holding-heart"></i> Donate
+            </button>
+        </div>
+
+    </header>
+
+    <!-- Mobile Overlay -->
+    <div class="overlay" id="mobileOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg" id="heroBackground"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 id="heroTitle">Love & Care for Our Elderly Family</h1>
+                <p id="heroDescription">Sai Kakkum Karangal provides a warm, loving home where elderly individuals find
+                    respect, care, and companionship in their golden years.</p>
+                <div class="hero-buttons">
+                    <a href="#donate" class="btn">
+                        <i class="fas fa-heart"></i> Donate Now
+                    </a>
+                    <a href="#activities" class="btn btn-secondary">
+                        <i class="fas fa-eye"></i> See Our Work
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Our Mission</h2>
+                <p>Providing compassionate care since 2005</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Our Home</h3>
+                    <p>A safe, loving environment in Pudupattinam where 40+ elderly residents find peace, care, and
+                        dignity every day.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To provide quality care, medical support, and emotional companionship ensuring dignified living
+                        for every resident.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be a model care home inspiring community support for elderly welfare across Tamil Nadu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <div class="section-title">
+                <h2>Daily Activities</h2>
+                <p>Engaging programs for physical and mental wellbeing</p>
+            </div>
+
+            <div class="activities-grid" id="activitiesContainer">
+                <!-- Activities loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Achievements</h2>
+                <p>Milestones that make us proud</p>
+            </div>
+
+            <div class="achievements-grid" id="achievementsContainer">
+                <!-- Achievements loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Gallery</h2>
+                <p>Moments of joy and care</p>
+            </div>
+            <div class="gallery-tabs">
+                <button class="tab-button active-tab" data-tab="images">Images</button>
+                <button class="tab-button" data-tab="videos">Videos</button>
+            </div>
+            <div class="gallery-container active-tab-content" id="imagesTab">
+                <div class="gallery-grid" id="galleryImagesContainer">
+                    <!-- Images loaded via JS -->
+                </div>
+            </div>
+            <div class="gallery-container" id="videosTab">
+                <div class="gallery-grid" id="galleryVideosContainer">
+                    <!-- Videos loaded via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content" style="max-width: 800px;">
+            <div class="modal-header">
+                <h3 style="color: white; margin: 0;">Watch Video</h3>
+                <button class="close-modal" onclick="closeVideoModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="videoPlayerContainer" style="width: 100%; height: 400px;">
+                    <!-- Video player will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donation">
+        <div class="container">
+            <div class="section-title">
+                <h2>Your Contribution Matters</h2>
+                <p>Choose how you'd like to support our elderly family</p>
+            </div>
+
+            <table class="donation-table">
+                <thead>
+                    <tr>
+                        <th>Support Type</th>
+                        <th>Description</th>
+                        <th>Monthly Amount</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Food Sponsor</strong></td>
+                        <td>Provide nutritious meals for one resident</td>
+                        <td class="donation-amount">₹1,000</td>
+                        <td><button class="btn" onclick="openDonationForm('Food Sponsor', 1000)">Donate</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Medical Care</strong></td>
+                        <td>Support medical expenses and checkups</td>
+                        <td class="donation-amount">₹2,500</td>
+                        <td><button class="btn" onclick="openDonationForm('Medical Care', 2500)">Donate</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Full Support</strong></td>
+                        <td>Complete care for one resident</td>
+                        <td class="donation-amount">₹5,000</td>
+                        <td><button class="btn" onclick="openDonationForm('Full Support', 5000)">Donate</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Custom Amount</strong></td>
+                        <td>Any amount you wish to contribute</td>
+                        <td class="donation-amount">Any</td>
+                        <td><button class="btn" onclick="openDonationForm('Custom Donation', 0)">Donate</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>What People Say</h2>
+                <p>Feedback from families and supporters</p>
+            </div>
+
+            <div class="reviews-carousel">
+                <div class="swiper">
+                    <div class="swiper-wrapper" id="reviewsContainer">
+                        <!-- Reviews loaded via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch or visit our home</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>Sai Kakkum Karangal<br>
+                        Pudupattinam, Thanjavur<br>
+                        Tamil Nadu - 614 616</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+91 74491 44603<br>
+                        +91 0435 246 7890<br>
+                        24/7 Helpline</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>care@saikakkumkarangal.org<br>
+                        donations@saikakkumkarangal.org</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Visiting Hours</h3>
+                    <p>Monday - Saturday<br>
+                        9:00 AM - 6:00 PM<br>
+                        Sunday: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Sai Kakkum Karangal</h3>
+                    <p style="color: #ddd; margin-bottom: 20px;">Providing compassionate elderly care since 2005.
+                        Registered under Tamil Nadu Trust Act.</p>
+                    <div class="footer-links">
+                        <li><a href="admin.html"><i class="fas fa-user-shield"></i> Admin Login</a></li>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="#activities"><i class="fas fa-running"></i> Activities</a></li>
+                        <li><a href="#gallery"><i class="fas fa-images"></i> Gallery</a></li>
+                        <li><a href="#donate"><i class="fas fa-donate"></i> Donate</a></li>
+                        <li><a href="#contact"><i class="fas fa-phone"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Bank Details</h3>
+                    <p style="color: #ddd; font-size: 0.9rem;">
+                        <strong>Account Name:</strong> Sai Kakkum Karangal Trust<br>
+                        <strong>Bank:</strong> Indian Bank<br>
+                        <strong>Account No:</strong> 12345678901<br>
+                        <strong>IFSC:</strong> IDIB000P123<br>
+                        <strong>Branch:</strong> Pudupattinam
+                    </p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Sai Kakkum Karangal Old Age Home. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Contact Buttons -->
+    <div class="fixed-contact">
+        <a href="#" class="whatsapp-btn" id="whatsappBtn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://maps.google.com/?q=Sai+Kakkum+Karangal+Pudupattinam+Thanjavur" target="_blank"
+            class="location-btn">
+            <i class="fas fa-map-marker-alt"></i>
+        </a>
+    </div>
+
+    <!-- Donation Modal -->
+    <div class="modal" id="donationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 style="color: white; margin: 0;">Support Our Elderly</h3>
+                <button class="close-modal" id="closeDonationModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="donationForm">
+                    <div class="form-group">
+                        <label for="donorName">Full Name *</label>
+                        <input type="text" id="donorName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorPhone">WhatsApp Number *</label>
+                        <input type="tel" id="donorPhone" placeholder="Enter WhatsApp number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donationType">Support Type</label>
+                        <select id="donationType" required>
+                            <option value="Food Sponsor">Food Sponsor (₹1,000/month)</option>
+                            <option value="Medical Care">Medical Care (₹2,500/month)</option>
+                            <option value="Full Support">Full Support (₹5,000/month)</option>
+                            <option value="Custom">Custom Amount</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="customAmountGroup" style="display: none;">
+                        <label for="customAmount">Enter Amount (₹)</label>
+                        <input type="number" id="customAmount" placeholder="Enter amount" min="100">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donationMessage">Message (Optional)</label>
+                        <textarea id="donationMessage" rows="3"
+                            placeholder="Any specific purpose for donation?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" onclick="sendToWhatsApp()" style="width: 100%;">
+                        <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                    </button>
+                </div>
+
+                <div class="success-message" id="successMessage">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Thank You!</h3>
+                    <p>Your information has been shared successfully.</p>
+                    <p><strong>Our trust will contact you within 24 hours.</strong></p>
+                    <button class="btn" onclick="closeDonationForm()" style="margin-top: 20px;">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <i class="fas fa-check-circle" style="font-size: 1.5rem; color: var(--success);"></i>
+            <div>
+                <strong>Success!</strong>
+                <p style="margin-top: 5px; font-size: 0.9rem;">Your information has been shared</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Initialize storage and load content
+        document.addEventListener('DOMContentLoaded', function () {
+            // Hide loading spinner
+            setTimeout(() => {
+                document.getElementById('pageLoadingSpinner').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('pageLoadingSpinner').style.display = 'none';
+                }, 300);
+            }, 500);
+
+            // Initialize localStorage if not exists
+            initializeStorage();
+
+            // Load all content
+            loadHeroContent();
+            loadActivities();
+            loadAchievements();
+            loadGallery();
+            loadReviews();
+
+            // Initialize UI components
+            initMobileMenu();
+            initGalleryTabs();
+            initSmoothScroll();
+            setupEventListeners();
+            initSwiper();
+        });
+
+        function initializeStorage() {
+            // Initialize default content if not exists
+            if (!localStorage.getItem('heroContent')) {
+                localStorage.setItem('heroContent', JSON.stringify({
+                    title: "Love & Care for Our Elderly Family",
+                    description: "Sai Kakkum Karangal provides a warm, loving home where elderly individuals find respect, care, and companionship in their golden years.",
+                    background: "https://static.vecteezy.com/system/resources/thumbnails/048/284/720/small/simple-soft-blank-subtle-cream-horizontal-plain-background-with-decorative-mandala-artwork-texture-vector.jpg"
+                }));
+            }
+
+            if (!localStorage.getItem('activities') || JSON.parse(localStorage.getItem('activities')).length === 0) {
+                localStorage.setItem('activities', JSON.stringify([
+                    {
+                        id: 1,
+                        title: "Morning Yoga & Meditation",
+                        description: "Daily yoga sessions to maintain flexibility and mental peace for our residents.",
+                        image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        date: "Daily at 6:30 AM"
+                    },
+                    {
+                        id: 2,
+                        title: "Medical Checkups",
+                        description: "Regular health monitoring and doctor visits ensuring wellbeing.",
+                        image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        date: "Daily Health Check"
+                    }
+                ]));
+            }
+
+            if (!localStorage.getItem('achievements') || JSON.parse(localStorage.getItem('achievements')).length === 0) {
+                localStorage.setItem('achievements', JSON.stringify([
+                    {
+                        id: 1,
+                        title: "500+ Elderly Served",
+                        description: "Provided care and shelter to over 500 elderly individuals since 2005.",
+                        image: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        date: "2005 - Present"
+                    },
+                    {
+                        id: 2,
+                        title: "Best Care Home Award",
+                        description: "Recognized as Best Elderly Care Home in Tamil Nadu 2022.",
+                        image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        date: "2022"
+                    }
+                ]));
+            }
+
+            // Initialize gallery with proper video examples
+            if (!localStorage.getItem('gallery') || JSON.parse(localStorage.getItem('gallery')).length === 0) {
+                const gallery = [
+                    {
+                        id: 1,
+                        type: "image",
+                        source: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        caption: "Our Happy Residents"
+                    },
+                    {
+                        id: 2,
+                        type: "image",
+                        source: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                        caption: "Daily Activities"
+                    },
+                    {
+                        id: 3,
+                        type: "video",
+                        source: "https://www.youtube.com/watch?v=7wtfhZwyrcc",
+                        caption: "About Our Home",
+                        thumbnail: "https://img.youtube.com/vi/7wtfhZwyrcc/hqdefault.jpg"
+                    },
+                    {
+                        id: 4,
+                        type: "video",
+                        source: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+                        caption: "Success Stories",
+                        thumbnail: "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg"
+                    }
+                ];
+                localStorage.setItem('gallery', JSON.stringify(gallery));
+            }
+
+            if (!localStorage.getItem('reviews') || JSON.parse(localStorage.getItem('reviews')).length === 0) {
+                localStorage.setItem('reviews', JSON.stringify([
+                    {
+                        id: 1,
+                        name: "B. Priyanka",
+                        position: "Tanjore District Collector",
+                        review: "The care and dedication shown by Sai Kakkum Karangal is exceptional. A model for elderly care homes.",
+                        rating: 5,
+                        image: "https://cdn-icons-png.flaticon.com/512/9159/9159750.png"
+                    }
+                ]));
+            }
+        }
+
+        function loadHeroContent() {
+            const heroContent = JSON.parse(localStorage.getItem('heroContent'));
+            if (heroContent) {
+                document.getElementById('heroTitle').textContent = heroContent.title;
+                document.getElementById('heroDescription').textContent = heroContent.description;
+                if (heroContent.background) {
+                    document.getElementById('heroBackground').style.backgroundImage = `url('${heroContent.background}')`;
+                }
+            }
+        }
+
+        function loadActivities() {
+            const activities = JSON.parse(localStorage.getItem('activities')) || [];
+            const container = document.getElementById('activitiesContainer');
+
+            container.innerHTML = activities.map(activity => `
+                <div class="activity-card">
+                    <div class="card-img">
+                        <img src="${activity.image}" alt="${activity.title}">
+                    </div>
+                    <div class="card-content">
+                        <h3>${activity.title}</h3>
+                        <p class="card-date"><i class="far fa-calendar"></i> ${activity.date}</p>
+                        <p>${activity.description}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function loadAchievements() {
+            const achievements = JSON.parse(localStorage.getItem('achievements')) || [];
+            const container = document.getElementById('achievementsContainer');
+
+            container.innerHTML = achievements.map(achievement => `
+                <div class="achievement-card">
+                    <div class="card-img">
+                        <img src="${achievement.image}" alt="${achievement.title}">
+                    </div>
+                    <div class="card-content">
+                        <h3>${achievement.title}</h3>
+                        <p class="card-date"><i class="fas fa-trophy"></i> ${achievement.date}</p>
+                        <p>${achievement.description}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function loadGallery() {
+            const gallery = JSON.parse(localStorage.getItem('gallery')) || [];
+            const imagesContainer = document.getElementById('galleryImagesContainer');
+            const videosContainer = document.getElementById('galleryVideosContainer');
+
+            // Separate images and videos
+            const images = gallery.filter(item => item.type === 'image');
+            const videos = gallery.filter(item => item.type === 'video');
+
+            // Load images
+            imagesContainer.innerHTML = images.map(item => `
+        <div class="gallery-item">
+            <img src="${item.source}" alt="${item.caption}" 
+                 onclick="openImageModal('${item.source}', '${item.caption}')">
+            <div class="gallery-overlay">
+                <div class="gallery-caption">${item.caption}</div>
+            </div>
+        </div>
+    `).join('');
+
+            // Load videos
+            videosContainer.innerHTML = videos.map(item => {
+                // Extract video ID for thumbnail if YouTube
+                let thumbnailUrl = item.thumbnail || 'https://img.youtube.com/vi/default/hqdefault.jpg';
+
+                if (item.source.includes('youtube.com') || item.source.includes('youtu.be')) {
+                    const videoId = extractYouTubeId(item.source);
+                    if (videoId) {
+                        thumbnailUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+                    }
+                }
+
+                return `
+            <div class="gallery-video-item" onclick="playVideo('${item.source}', '${item.caption}')">
+                <img src="${thumbnailUrl}" alt="${item.caption}">
+                <div class="video-play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+                <div class="video-caption">${item.caption}</div>
+            </div>
+        `;
+            }).join('');
+        }
+
+        // Extract YouTube Video ID
+        function extractYouTubeId(url) {
+            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+            const match = url.match(regExp);
+            return (match && match[2].length === 11) ? match[2] : null;
+        }
+
+        // Play video function
+        function playVideo(videoUrl, caption) {
+            const modal = document.getElementById('videoModal');
+            const playerContainer = document.getElementById('videoPlayerContainer');
+
+            // Convert to embed URL if needed
+            let embedUrl = videoUrl;
+            if (videoUrl.includes('youtube.com') && !videoUrl.includes('embed')) {
+                const videoId = extractYouTubeId(videoUrl);
+                if (videoId) {
+                    embedUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+                }
+            }
+
+            playerContainer.innerHTML = `
+        <iframe 
+            src="${embedUrl}" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    `;
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close video modal
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const playerContainer = document.getElementById('videoPlayerContainer');
+
+            // Stop the video
+            playerContainer.innerHTML = '';
+
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Open image modal (optional enhancement)
+        function openImageModal(src, caption) {
+            // You can add an image modal here if needed
+            console.log('Open image:', src, caption);
+        }
+
+        function loadReviews() {
+            const reviews = JSON.parse(localStorage.getItem('reviews')) || [];
+            const container = document.getElementById('reviewsContainer');
+
+            container.innerHTML = reviews.map(review => `
+                <div class="swiper-slide">
+                    <div class="review-card">
+                        <div class="review-rating">
+                            ${'★'.repeat(review.rating)}${'☆'.repeat(5 - review.rating)}
+                        </div>
+                        <p>"${review.review}"</p>
+                        <div class="reviewer-info">
+                            <img src="${review.image}" alt="${review.name}" class="reviewer-img">
+                            <div>
+                                <h4>${review.name}</h4>
+                                <p>${review.position}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function initSwiper() {
+            const swiper = new Swiper('.swiper', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2
+                    },
+                    1024: {
+                        slidesPerView: 3
+                    }
+                }
+            });
+        }
+
+        function initMobileMenu() {
+            const menuBtn = document.getElementById('mobileMenuBtn');
+            const menu = document.getElementById('mainMenu');
+
+            menuBtn.addEventListener('click', () => {
+                menu.classList.toggle('active');
+                menuBtn.innerHTML = menu.classList.contains('active')
+                    ? '<i class="fas fa-times"></i>'
+                    : '<i class="fas fa-bars"></i>';
+            });
+        }
+
+        function initGalleryTabs() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.gallery-container');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all
+                    tabButtons.forEach(btn => btn.classList.remove('active-tab'));
+                    tabContents.forEach(content => content.classList.remove('active-tab-content'));
+
+                    // Add active class to clicked
+                    button.classList.add('active-tab');
+                    const tabName = button.getAttribute('data-tab');
+                    document.getElementById(tabName + 'Tab').classList.add('active-tab-content');
+                });
+            });
+        }
+
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        window.scrollTo({
+                            top: target.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        function setupEventListeners() {
+            // Donation type change
+            document.getElementById('donationType').addEventListener('change', function () {
+                document.getElementById('customAmountGroup').style.display =
+                    this.value === 'Custom' ? 'block' : 'none';
+            });
+
+            // WhatsApp button
+            document.getElementById('whatsappBtn').addEventListener('click', function (e) {
+                e.preventDefault();
+                window.open('https://wa.me/917449144603?text=Hello%20Sai%20Kakkum%20Karangal,%20I%20would%20like%20to%20know%20more%20about%20your%20work', '_blank');
+            });
+
+            // Close modal buttons
+            document.getElementById('closeDonationModal').addEventListener('click', closeDonationForm);
+            document.getElementById('donationModal').addEventListener('click', function (e) {
+                if (e.target === this) closeDonationForm();
+            });
+        }
+
+        // Donation functions
+        let currentDonationType = '';
+        let currentDonationAmount = 0;
+
+        function openDonationForm(type, amount) {
+            currentDonationType = type;
+            currentDonationAmount = amount;
+
+            const modal = document.getElementById('donationModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDonationForm() {
+            const modal = document.getElementById('donationModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function sendToWhatsApp() {
+            const name = document.getElementById('donorName').value;
+            const phone = document.getElementById('donorPhone').value;
+            const type = document.getElementById('donationType').value;
+            const message = document.getElementById('donationMessage').value;
+
+            if (!name || !phone) {
+                alert('Please fill in all required fields');
+                return;
+            }
+
+            // Create WhatsApp message
+            const whatsappMessage = `Donation Interest - Sai Kakkum Karangal%0A%0A` +
+                `Name: ${name}%0A` +
+                `Phone: ${phone}%0A` +
+                `Type: ${type}%0A` +
+                `Message: ${message || 'N/A'}`;
+
+            // Show success
+            document.getElementById('donationForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+
+            // Open WhatsApp
+            setTimeout(() => {
+                window.open(`https://wa.me/919876543210?text=${whatsappMessage}`, '_blank');
+            }, 1000);
+
+            // Store donation
+            const donations = JSON.parse(localStorage.getItem('donations') || '[]');
+            donations.push({
+                name,
+                phone,
+                type,
+                message,
+                date: new Date().toISOString()
+            });
+            localStorage.setItem('donations', JSON.stringify(donations));
+
+            // Show notification
+            showNotification();
+        }
+
+        function showNotification() {
+            const notification = document.getElementById('notification');
+            notification.classList.add('show');
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+
+        // Export functions for global use
+        window.openDonationForm = openDonationForm;
+        window.closeDonationForm = closeDonationForm;
+        window.sendToWhatsApp = sendToWhatsApp;
+    </script>
+</body>
+
+</html>
